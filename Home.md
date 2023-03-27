@@ -1,6 +1,6 @@
-Welcome to the Project1 wiki!
+___Welcome to the Project1 wiki!___
 
-A basic framework of what our digital shop includes:
+# A basic framework of what our digital shop includes:
 
 ### 1.	Shopping Section
 
@@ -28,7 +28,7 @@ A basic framework of what our digital shop includes:
 
 •	Management of inventory and order fulfillment
 
-###4.	Logistics Section
+### 4.	Logistics Section
 
 •	Calculation of shipping cost based on buyer's location and order details
 
