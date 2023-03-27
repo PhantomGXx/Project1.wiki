@@ -1,6 +1,6 @@
 ___Welcome to the Project1 wiki!___
 
-_Written by ASN (401104179)
+_Written by ASN (401104179)_
 
 # A basic framework of my Digital Shop
 
