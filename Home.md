@@ -1,6 +1,8 @@
 ___Welcome to the Project1 wiki!___
 
-# A basic framework of what our digital shop includes:
+_Written by ASN (401104179)
+
+# A basic framework of my Digital Shop
 
 ### 1.	Shopping Section
 
